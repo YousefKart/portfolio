@@ -4,7 +4,7 @@ export const projectData: ProjectType[] = [
   {
     title: 'Horizon 2',
     subtitle: 'Event-Driven Quantitative Trading System',
-    images: [],
+    images: ['/images/Horizon2.png'],
     date: '2026',
     duration: 'Ongoing',
     description: `Horizon 2.0 is a ground-up rebuild of Horizon focused on real-time quantitative analysis, autonomous paper trading, and portfolio-level performance tracking.\n
